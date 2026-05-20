@@ -1,0 +1,77 @@
+// 全局样式变量
+$primary-color: #6366F1;
+$primary-gradient: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+$text-primary: #1A1F36;
+$text-secondary: #4B5563;
+$text-muted: #6B7280;
+$bg-light: #F7F8FC;
+$bg-white: #FFFFFF;
+$border-color: #EEF0F7;
+$border-light: #F3F4F6;
+
+// 标签颜色
+$tag-help: #FFF1F2;  // 课程求助
+$tag-help-text: #E11D48;
+$tag-share: #EFF6FF; // 经验分享
+$tag-share-text: #2563EB;
+$tag-consult: #FEF3C7; // 选课咨询
+$tag-consult-text: #D97706;
+
+// 通用卡片样式
+.card {
+  background: $bg-white;
+  border-radius: 16px;
+  box-shadow: 0px 2px 6px rgba(99, 102, 241, 0.04);
+  outline: 1px $border-color solid;
+  outline-offset: -1px;
+  margin-bottom: 12px;
+}
+
+// 头像样式
+.avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  
+  &.purple { background: linear-gradient(135deg, #A78BFA 0%, #6366F1 100%); }
+  &.orange { background: linear-gradient(135deg, #FB923C 0%, #F97316 100%); }
+  &.pink { background: linear-gradient(135deg, #F472B6 0%, #EC4899 100%); }
+}
+
+// 标签样式
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  
+  &.help { background: $tag-help; color: $tag-help-text; }
+  &.share { background: $tag-share; color: $tag-share-text; }
+  &.consult { background: $tag-consult; color: $tag-consult-text; }
+}
+
+// 底部安全区
+.safe-bottom {
+  padding-bottom: constant(safe-area-inset-bottom);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+// 页面容器
+.page-container {
+  min-height: 100vh;
+  background: $bg-light;
+  padding-bottom: 84px;
+}
+
+// 通用文字样式
+.text-primary { color: $text-primary; }
+.text-secondary { color: $text-secondary; }
+.text-muted { color: $text-muted; }
